@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <form action="http://www.omdbapi.com/?i=tt3896198&apikey=579a81e3" class="formClass">
+        
+        <div class="containerFormInput">
+            <label for="titleInput">Title:</label>
+            <input type="text" id="titleInput" name="titleInput">
+            <label for="typeInput">Type:</label>
+            <select name="typeInput" id="typeInput">
+                <option value="movie">Movie</option>
+                <option value="series">Series</option>
+                <option value="episode">Episode</option>
+            </select>
+            <button class="formButton">Search</button>
+
+        </div>
+
+        <div class="movieSearchContainer" id="movieContainer" hidden>
+            <h3>Films:</h3>
+            <h3 hidden> Movie not found</h3>
+            <div id="cardsWrapper" class="cardsWrapper"></div>
+        </div>
+
+        <div id="pagination" class="paginationDiv" hidden></div>
+    </div>
+
+
+
+    </form>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
